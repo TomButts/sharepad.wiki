@@ -46,7 +46,8 @@ To open cypress test suite
 ```
 npx cypress open
 ```
-![](https://imgur.com/a/J379vPd)
+
+See an example image [showing a working spec](https://pasteboard.co/9o48aWdV2buP.png)
 
 
 # Project Roadmap
