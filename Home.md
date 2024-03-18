@@ -11,17 +11,29 @@ The project only has a couple of weeks' worth of dev time at the time of writing
 I have been using Docker Compose to serve the application during development which I can give out on request.
 
 To set up the app you will need to run the following:
-* `composer install`
-* `php bin/console doctrine:schema:create`
-* `php bin/console doctrine:migrations:migrate`
-* `php bin/console doctrine:fixtures:load`
+
+Install the project dependencies
+> composer install
+
+Initialise the db schema
+> php bin/console doctrine:schema:create
+
+Run the migrations to further set up data structures
+> php bin/console doctrine:migrations:migrate
+
+Load up local test user for aid in development
+> php bin/console doctrine:fixtures:load
 
 Then to launch vue in dev mode
-* `npm install`
-* `npm run watch`
+
+Install npm packages
+> npm install
+
+Run the vue app
+> npm run watch
 
 To open cypress test suite
-`npx cypress open`
+> npx cypress open
 
 # Project Roadmap
 
