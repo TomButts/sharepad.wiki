@@ -8,9 +8,10 @@ The project only has a couple of weeks' worth of dev time at the time of writing
 
 # Installation
 
-I have been using Docker Compose to serve the application during development which I can give out on request.
+I have been using Docker Compose to serve the application during development which I will share in a separate repository. The set up I have been using is to put `sharepad/` folder on the same level as `docker_dev/` but with small edits to the `docker-compose.yml` you can mount the project from wherever you have it saved.
 
-To set up the app you will need to run the following:
+
+### Symfony App Initialisation
 
 Install the project dependencies
 ```
@@ -21,18 +22,16 @@ Initialise the db schema
 ```
 php bin/console doctrine:schema:create
 ```
-
 Run the migrations to further set up data structures
 ```
 php bin/console doctrine:migrations:migrate
 ```
-
 Load up local test user for aid in development
 ```
 php bin/console doctrine:fixtures:load
 ```
 
-Then to launch vue in dev mode
+### Vue App Initialisation
 
 Install npm packages
 ```
@@ -43,6 +42,7 @@ Run the vue app
 ```
 npm run watch
 ```
+### Testing
 
 To open cypress test suite
 ```
