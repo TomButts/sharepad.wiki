@@ -46,6 +46,8 @@ To open cypress test suite
 ```
 npx cypress open
 ```
+![](https://imgur.com/a/J379vPd)
+
 
 # Project Roadmap
 
