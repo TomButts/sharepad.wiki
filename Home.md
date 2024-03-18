@@ -12,8 +12,8 @@ I have been using Docker Compose to serve the application during development whi
 
 To set up the app you will need to run the following:
 
-Install the project dependencies
-> composer install
+```Install the project dependencies
+# composer install
 
 Initialise the db schema
 > php bin/console doctrine:schema:create
