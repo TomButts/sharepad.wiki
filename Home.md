@@ -12,25 +12,25 @@ I have been using Docker Compose to serve the application during development whi
 
 To set up the app you will need to run the following:
 
-```Install the project dependencies
-# composer install
+Install the project dependencies
+```composer install```
 
 Initialise the db schema
-> php bin/console doctrine:schema:create
+```php bin/console doctrine:schema:create```
 
 Run the migrations to further set up data structures
-> php bin/console doctrine:migrations:migrate
+```php bin/console doctrine:migrations:migrate```
 
 Load up local test user for aid in development
-> php bin/console doctrine:fixtures:load
+```php bin/console doctrine:fixtures:load```
 
 Then to launch vue in dev mode
 
 Install npm packages
-> npm install
+```npm install```
 
 Run the vue app
-> npm run watch
+```npm run watch```
 
 To open cypress test suite
 > npx cypress open
