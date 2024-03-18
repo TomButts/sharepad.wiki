@@ -1,5 +1,3 @@
-# Project Aims
-
 This project was created as a way for me to explore personal interests in web technologies. The app could be called an Apple Notes clone at a very early stage. So far basic note functionality, very basic sharing functionality, and real-time shared updates have been implemented.
 
 My main goal with this application is not to create a fully functioning Apple Notes clone, but to create a minimum viable product, and then continue exploring things around the application like testing frameworks, learning Vue best practices, setting up deployment pipelines (with a view to CI/CD), and architecting AWS services.
